@@ -236,3 +236,99 @@ print()
 print("Thank you and have a nice day!")
 
 print("==============================================")
+
+"""
+Output:
+
+Your Name?: Anand Vinodkumar
+
+Hello Anand Vinodkumar! Welcome to the Special Number Finder!        
+=====================================================================
+
+Here you can enter a number and check whether that number is         
+(i) An Armstrong number
+(ii) A Prime number
+(iii) A spy number
+(iv) A Palindrome number
+(v) A Perfect number
+(vi) A Neon number
+
+
+Let's get started, shall we?
+
+What do you want to find out?
+
+Please enter the Roman Number of the option without brackets: i
+
+-------------------Armstrong Number------------------
+Enter a number: 153
+153 is an Armstrong number.
+
+Do you want to check more?(yes/no): y
+What do you want to find out?
+
+Please enter the Roman Number of the option without brackets: ii
+
+-------------------Prime Number------------------
+Enter a number: 7
+7 is a prime number
+
+Do you want to check more?(yes/no): y
+What do you want to find out?
+
+Please enter the Roman Number of the option without brackets: iii
+
+-------------------Spy Number------------------
+Enter a number: 22
+22 is a spy number.
+
+Do you want to check more?(yes/no): y
+What do you want to find out?
+
+Please enter the Roman Number of the option without brackets: iv
+
+-------------------Palindrome Number------------------
+Enter a number: 1331
+1331 is a palindrome
+
+Do you want to check more?(yes/no): y
+What do you want to find out?
+
+Please enter the Roman Number of the option without brackets: v
+
+-------------------Perfect Number------------------
+Enter a number: 28
+28 is a perfect number.
+
+Do you want to check more?(yes/no): y
+What do you want to find out?
+
+Please enter the Roman Number of the option without brackets: vi
+
+-------------------Neon Number------------------
+Enter a number: 9
+9 is a neon number.
+
+Do you want to check more?(yes/no): y
+What do you want to find out?
+
+Please enter the Roman Number of the option without brackets: (i)
+
+Your choice should not contain any brackets
+==============================================
+Please try again
+
+Please enter the Roman Number of the option without brackets: x
+Please enter a valid option.
+==============================================
+Please enter the Roman Number of the option without brackets: i
+-------------------Armstrong Number------------------
+Enter a number: 153
+153 is an Armstrong number.
+
+Do you want to check more?(yes/no): n
+
+Thank you and have a nice day!
+==============================================
+
+"""
